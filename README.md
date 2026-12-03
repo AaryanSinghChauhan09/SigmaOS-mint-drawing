@@ -1,6 +1,6 @@
 # SigmaOS-mint-drawing
 
-Drawing Tool for SigmaOS inspired by Linux Mint
+Drawing Tool for SigmaOS SigmaOS-native component
 
 - **Category:** Utilities
 - **Engine:** drawing

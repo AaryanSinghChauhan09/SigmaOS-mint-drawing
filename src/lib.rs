@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-mint-drawing: mint drawing component model.
 //!
 //! Real implementation: drawings, events, validation, deterministic storage.
