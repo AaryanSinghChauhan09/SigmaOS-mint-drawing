@@ -242,7 +242,7 @@ impl Document {
 }
 
 /// Load Xournal++-style `.xopp`-adjacent metadata? Keep it simple:
-/// parse a stroke from "kind,color,width,x,y,p;x,y,p;..." line format.
+/// Parse a stroke from `kind|color|width|x,y,p;x,y,p;...` line format.
 pub fn parse_stroke_line(line: &str, id: u64) -> Option<Stroke> {
     let mut parts = line.splitn(4, '|');
     let kind = StrokeKind::parse(parts.next()?.trim());
