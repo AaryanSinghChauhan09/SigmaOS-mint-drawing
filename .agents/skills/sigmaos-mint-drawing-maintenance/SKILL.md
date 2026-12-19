@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mint-drawing-maintenance
-description: Maintain SigmaOS-mint-drawing (system): Drawing Tool for SigmaOS SigmaOS-native component
+description: "Maintain SigmaOS-mint-drawing (system): Drawing Tool for SigmaOS SigmaOS-native component"
 ---
 
 # SigmaOS-mint-drawing Maintenance & Parity Skill
