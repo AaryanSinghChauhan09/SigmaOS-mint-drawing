@@ -1,6 +1,6 @@
 # SigmaOS-mint-drawing
 
-Drawing Tool for SigmaOS SigmaOS-native component
+mint-drawing — multicall CLI over system backend(s).
 
 ## Overview
 
