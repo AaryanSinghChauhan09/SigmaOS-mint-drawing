@@ -3,7 +3,7 @@ name = "SigmaOS-mint-drawing"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Drawing Tool for SigmaOS SigmaOS-native component"
+description = "mint-drawing — multicall CLI over system backend(s)"
 upstream = []
 
 [contract]
