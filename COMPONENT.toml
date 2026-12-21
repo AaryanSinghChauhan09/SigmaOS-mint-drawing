@@ -7,7 +7,7 @@ description = "mint-drawing — multicall CLI over system backend(s)"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-mint-drawing"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
