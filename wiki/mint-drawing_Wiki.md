@@ -6,7 +6,7 @@ mint-drawing — multicall CLI over system backend(s)
 
 SigmaOS-mint-drawing is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `sigmaos-mint-drawing`
 
 **Depends on:** `SigmaOS-system`
 
