@@ -1,6 +1,6 @@
 # SigmaOS-mint-drawing Component Wiki
 
-mint-drawing — multicall CLI over system backend(s)
+Multicall CLI over system backend(s)
 
 ## Overview
 

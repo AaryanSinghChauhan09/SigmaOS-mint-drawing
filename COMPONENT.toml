@@ -3,7 +3,7 @@ name = "SigmaOS-mint-drawing"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "mint-drawing — multicall CLI over system backend(s)"
+description = "Multicall CLI over system backend(s)"
 license = "GPL-3.0-or-later"
 upstream = []
 

@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** mint-drawing — multicall CLI over system backend(s)
+- **Description:** Multicall CLI over system backend(s)
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-mint-drawing` · Version `0.1.0` · Kind `-mint-drawing` · Category `sigmaos`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

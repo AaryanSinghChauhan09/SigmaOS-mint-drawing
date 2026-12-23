@@ -1,6 +1,6 @@
 # SigmaOS-mint-drawing
 
-- **Description:** mint-drawing — multicall CLI over system backend(s)
+- **Description:** Multicall CLI over system backend(s)
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~452 non-empty LOC
 - **Tests:** `tests/` present

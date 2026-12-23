@@ -1,10 +1,10 @@
 # SigmaOS-mint-drawing
 
-mint-drawing — multicall CLI over system backend(s).
+Multicall CLI over system backend(s).
 
 ## Overview
 
-`SigmaOS-mint-drawing` — mint-drawing — multicall CLI over system backend(s). It follows the fleet-wide
+`SigmaOS-mint-drawing` — Multicall CLI over system backend(s). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
