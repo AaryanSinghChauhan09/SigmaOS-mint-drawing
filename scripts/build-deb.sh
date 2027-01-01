@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Multicall CLI over system backend(s)
- Multicall CLI over system backend(s)
+ SigmaOS component: Multicall CLI over system backend(s)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
