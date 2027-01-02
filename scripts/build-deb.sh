@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-mint-drawing"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_mint_drawing" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-mint-drawing" \
         "${STAGE}/usr/bin/sigmaos-mint-drawing"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-mint-drawing/copyright"
