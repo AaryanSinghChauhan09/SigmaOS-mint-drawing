@@ -1,6 +1,7 @@
 ## SigmaOS-mint-drawing
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-mint-drawing — Development Plan
 - [mint-drawing_Wiki](mint-drawing_Wiki.md) — SigmaOS-mint-drawing Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-mint-drawing — Regression Matrix
 - [SIGMAOS-MINT-DRAWING_Wiki](SIGMAOS-MINT-DRAWING_Wiki.md) — SigmaOS-SigmaOS-mint-drawing Component Wiki
